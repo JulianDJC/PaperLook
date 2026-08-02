@@ -1,0 +1,11 @@
+# arXiv 论文数据（太大，不纳入版本控制）
+papers_*.json
+*/reports/*.md
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
