@@ -1,6 +1,8 @@
-# arXiv 论文数据（太大，不纳入版本控制）
+# 中间产物：抓取的论文、agent 打分、去重记录
+# 扁平化后 reports/ 在仓库根，旧的 */reports/*.md 模式已匹配不到，故改为 reports/*.md
+work/
 papers_*.json
-*/reports/*.md
+reports/*.md
 
 # Python
 __pycache__/
